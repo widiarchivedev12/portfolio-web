@@ -60,7 +60,7 @@ export function ExperienceTimeline({
               </p>
             </div>
             <div>
-              <div aria-hidden="true" className="relative h-[30px]">
+              <div aria-hidden="true" className="relative h-7.5">
                 {ticks.map((tick) => (
                   <span
                     key={tick.year}
@@ -70,7 +70,7 @@ export function ExperienceTimeline({
                 ))}
                 <span
                   className={cn(
-                    "absolute inset-y-[3px] rounded-xs border-[1.5px] border-foreground",
+                    "absolute inset-y-0.75 rounded-xs border-[1.5px] border-foreground",
                     BAR_FILL[entry.kind],
                   )}
                   style={{
@@ -82,7 +82,7 @@ export function ExperienceTimeline({
               <p className="mt-2.5 font-mono text-xs text-muted-foreground">
                 {entry.periodLabel}
               </p>
-              <p className="mt-2 max-w-[640px] text-base text-pretty">
+              <p className="mt-2 max-w-160 text-base text-pretty">
                 {entry.description}
               </p>
             </div>
@@ -94,7 +94,7 @@ export function ExperienceTimeline({
         <span className="type-display text-6xl leading-none lg:text-7xl">
           {CAREER_HIGHLIGHT.value}
         </span>
-        <span className="max-w-[420px] text-base">{CAREER_HIGHLIGHT.text}</span>
+        <span className="max-w-105 text-base">{CAREER_HIGHLIGHT.text}</span>
       </div>
     </div>
   );
