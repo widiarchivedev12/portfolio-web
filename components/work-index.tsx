@@ -28,7 +28,7 @@ export function WorkIndex({ items }: { items: readonly PortfolioItem[] }) {
                 i === active && "lg:bg-sulfur lg:text-navy",
               )}
             >
-              <span className="relative block h-[54px] w-[72px] overflow-hidden rounded-sm border border-border bg-muted lg:hidden">
+              <span className="relative block h-13.5 w-18 overflow-hidden rounded-sm border border-border bg-muted lg:hidden">
                 <Image
                   src={item.image}
                   alt=""
