@@ -7,6 +7,7 @@ import {
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { ThemeProvider } from "@/components/theme-provider";
+import { SITE_DESCRIPTION as DESCRIPTION, SITE_URL } from "@/lib/site";
 
 const bricolage = Bricolage_Grotesque({
   variable: "--font-heading",
@@ -26,10 +27,6 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
   display: "swap",
 });
-
-const SITE_URL = process.env.SITE_URL ?? "http://localhost:3000";
-const DESCRIPTION =
-  "Fullstack Developer from Banyuwangi. Builds web, mobile, and AI apps with React, Next.js, Laravel, Flutter, and RAG pipelines using Vercel AI SDK and pgvector.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
