@@ -65,13 +65,13 @@ export default async function PortfolioDetailPage({
 
       {/* Cover image */}
       <SectionAnimate delay={0.1}>
-        <div className="relative w-full aspect-video rounded-xl overflow-hidden mb-12">
+        <div className="relative w-full aspect-video rounded-xl overflow-hidden mb-12 bg-muted">
           <Image
             src={project.image}
             alt={`${project.title} cover screenshot`}
             fill
             sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px"
-            className="object-cover"
+            className={project.imageFit === "contain" ? "object-contain" : "object-cover"}
             priority
           />
         </div>
@@ -113,14 +113,14 @@ export default async function PortfolioDetailPage({
               {galleryImages.map((src, i) => (
                 <div
                   key={src}
-                  className="relative aspect-video rounded-lg overflow-hidden"
+                  className="relative aspect-video rounded-lg overflow-hidden bg-muted"
                 >
                   <Image
                     src={src}
                     alt={`${project.title} screenshot ${i + 2}`}
                     fill
                     sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 600px"
-                    className="object-cover"
+                    className={project.imageFit === "contain" ? "object-contain" : "object-cover"}
                   />
                 </div>
               ))}

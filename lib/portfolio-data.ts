@@ -7,6 +7,7 @@ export type PortfolioItem = {
   tech: string[];
   github?: string;
   site?: string;
+  imageFit?: "cover" | "contain";
 };
 
 export const PORTFOLIOS: PortfolioItem[] = [
@@ -82,6 +83,22 @@ export const PORTFOLIOS: PortfolioItem[] = [
     ],
     tech: ["React", "TypeScript", "Vite", "React Router", "Zustand", "Dexie", "Tailwind CSS", "Vitest"],
     github: "https://github.com/widiarchivedev12/fiokana",
+  },
+  {
+    slug: "stockers",
+    title: "Stockers",
+    description:
+      "Offline-first Android app for roastery stock opname. Tracks monthly inventory periods with carry-over balances, records inbound/outbound mutations in kg with auto-generated item codes, and enforces no-negative-stock rules. Exports period reports to Excel and supports full backup/restore — no server or account required. Built with Flutter and Drift (SQLite).",
+    image: "/stockers/stockers-1-beranda.png",
+    images: [
+      "/stockers/stockers-1-beranda.png",
+      "/stockers/stockers-2-kartu-stok.png",
+      "/stockers/stockers-3-mutasi.png",
+      "/stockers/stockers-4-input.png",
+    ],
+    tech: ["Flutter", "Dart", "Drift", "SQLite", "Android"],
+    github: "https://github.com/widiarchivedev12/stockers_flutter",
+    imageFit: "contain",
   },
   {
     slug: "banana88trans",
