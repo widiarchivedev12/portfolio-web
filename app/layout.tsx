@@ -1,19 +1,30 @@
 import type { Metadata } from "next";
-import { Manrope, DM_Sans } from "next/font/google";
+import {
+  Bricolage_Grotesque,
+  Instrument_Sans,
+  JetBrains_Mono,
+} from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import { ThemeProvider } from "@/components/theme-provider";
 import { Footer } from "@/components/footer";
 import { Navbar } from "@/components/navbar";
+import { ThemeProvider } from "@/components/theme-provider";
 
-const manrope = Manrope({
+const bricolage = Bricolage_Grotesque({
   variable: "--font-heading",
+  subsets: ["latin"],
+  axes: ["wdth", "opsz"],
+  display: "swap",
+});
+
+const instrumentSans = Instrument_Sans({
+  variable: "--font-sans",
   subsets: ["latin"],
   display: "swap",
 });
 
-const dmSans = DM_Sans({
-  variable: "--font-sans",
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-mono",
   subsets: ["latin"],
   display: "swap",
 });
@@ -120,18 +131,40 @@ const jsonLd = {
     "@type": "CollegeOrUniversity",
     name: "STIKOM PGRI Banyuwangi",
   },
-  award: "1st Place, Mobile Programming – Indoneris National IT Competition 2023",
+  award:
+    "1st Place, Mobile Programming – Indoneris National IT Competition 2023",
   knowsAbout: [
-    "React", "Next.js", "TypeScript", "JavaScript", "Svelte",
-    "Tailwind CSS", "Flutter", "React Native",
-    "Laravel", "Express.js", "Python", "FastAPI", "Hono",
-    "PostgreSQL", "MySQL", "Supabase", "Firebase", "Prisma",
-    "WordPress", "Faust.js", "Sanity CMS", "Headless CMS",
-    "Vercel AI SDK", "Groq", "Gemini", "pgvector", "RAG",
-    "Git", "Vercel",
+    "React",
+    "Next.js",
+    "TypeScript",
+    "JavaScript",
+    "Svelte",
+    "Tailwind CSS",
+    "Flutter",
+    "React Native",
+    "Laravel",
+    "Express.js",
+    "Python",
+    "FastAPI",
+    "Hono",
+    "PostgreSQL",
+    "MySQL",
+    "Supabase",
+    "Firebase",
+    "Prisma",
+    "WordPress",
+    "Faust.js",
+    "Sanity CMS",
+    "Headless CMS",
+    "Vercel AI SDK",
+    "Groq",
+    "Gemini",
+    "pgvector",
+    "RAG",
+    "Git",
+    "Vercel",
   ],
 };
-
 
 export default function RootLayout({
   children,
@@ -141,7 +174,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${manrope.variable} ${dmSans.variable} h-full antialiased`}
+      className={`${bricolage.variable} ${instrumentSans.variable} ${jetbrainsMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <body className="min-h-full flex flex-col">
