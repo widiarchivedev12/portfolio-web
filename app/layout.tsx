@@ -6,8 +6,6 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
-import { Footer } from "@/components/footer";
-import { Navbar } from "@/components/navbar";
 import { ThemeProvider } from "@/components/theme-provider";
 
 const bricolage = Bricolage_Grotesque({
@@ -189,9 +187,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange
         >
-          <Navbar />
           {children}
-          <Footer />
           <Analytics />
         </ThemeProvider>
       </body>
